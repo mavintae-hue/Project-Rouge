@@ -1,5 +1,5 @@
-import GameShell from "@/components/GameShell";
+import HexGameShell from "@/components/HexGameShell";
 
 export default function HomePage() {
-  return <GameShell />;
+  return <HexGameShell />;
 }

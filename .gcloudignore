@@ -1,0 +1,22 @@
+# Keep runtime artifacts (node_modules/, .next/, public/) unignored for --no-build Cloud Run deploy
+.git/
+.gitignore
+.env*
+.vercel/
+.next/cache/
+node_modules/.cache/
+node_modules/@next/swc*/
+node_modules/pixi.js/
+node_modules/lucide-react/
+node_modules/@img/
+.cache/
+.turbo/
+.venv/
+venv/
+__pycache__/
+*.pyc
+coverage/
+*.map
+*.d.ts
+*.tsbuildinfo
+scripts/raw_art/
