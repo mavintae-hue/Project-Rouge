@@ -1,5 +1,5 @@
-import HexGameShell from "@/components/HexGameShell";
+import FreeRoamGameShell from "@/components/FreeRoamGameShell";
 
 export default function HomePage() {
-  return <HexGameShell />;
+  return <FreeRoamGameShell />;
 }
